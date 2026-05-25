@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog &amp; Berita &ndash; ICCTF | Indonesia Climate Change Trust Fund</title>
+    <meta name="description" content="Berita, cerita lapangan, dan wawasan terbaru dari Indonesia Climate Change Trust Fund (ICCTF) seputar mitigasi, adaptasi, energi, dan ekosistem laut.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* ============================================
+           WORDPRESS THEME OVERRIDE - RESET
+           Forces all styles to override WP theme
+           ============================================ */
+        #icctf-blog-wrapper,
+        #icctf-blog-wrapper * {
+            box-sizing: border-box !important;
+        }
+        #icctf-blog-wrapper {
+            font-family: 'Poppins', sans-serif !important;
+            color: #2c3e50 !important;
+            line-height: 1.6 !important;
+            -webkit-font-smoothing: antialiased !important;
+        }
+        #icctf-blog-wrapper h1,
+        #icctf-blog-wrapper h2,
+        #icctf-blog-wrapper h3,
+        #icctf-blog-wrapper h4,
+        #icctf-blog-wrapper h5,
+        #icctf-blog-wrapper h6 {
+            font-family: 'Poppins', sans-serif !important;
+            color: #2c3e50 !important;
+            line-height: 1.3 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        #icctf-blog-wrapper p {
+            font-family: 'Poppins', sans-serif !important;
+            color: #2c3e50 !important;
+            margin: 0 !important;
+        }
+        #icctf-blog-wrapper a { text-decoration: none !important; }
+        #icctf-blog-wrapper ul,
+        #icctf-blog-wrapper li {
+            list-style: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        #icctf-blog-wrapper input,
+        #icctf-blog-wrapper button {
+            font-family: 'Poppins', sans-serif !important;
+        }
+
+        :root {
+            --primary-green: #1a7a3a;
+            --dark-green: #0d5a27;
+            --light-green: #2e9e50;
+            --accent-orange: #f39c12;
+            --accent-blue: #2980b9;
+            --accent-red: #e74c3c;
+            --accent-teal: #16a085;
+            --bg-light: #f8f9fa;
+            --bg-soft: #f1f5f3;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --text-muted: #95a5a6;
+            --border: #ecf0f1;
+            --white: #ffffff;
+            --gradient-ocean: linear-gradient(135deg, #1abc9c 0%, #2980b9 100%);
+            --gradient-forest: linear-gradient(135deg, #1a7a3a 0%, #2e9e50 100%);
+            --gradient-soft: linear-gradient(135deg, #f0faf3 0%, #e8f5ec 100%);
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+            --shadow-lg: 0 12px 40px rgba(0,0,0,0.15);
+            --radius: 14px;
+            --radius-sm: 8px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background: var(--white);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        #icctf-blog-wrapper .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ============================================
+           HERO
+           ============================================ */
+        #icctf-blog-wrapper .blog-hero {
+            background: var(--gradient-soft);
+            padding: 80px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        #icctf-blog-wrapper .blog-hero::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -120px;
+            width: 360px;
+            height: 360px;
+            background: rgba(26, 122, 58, 0.08);
+            border-radius: 50%;
+        }
+        #icctf-blog-wrapper .blog-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            left: -100px;
+            width: 280px;
+            height: 280px;
+            background: rgba(46, 158, 80, 0.08);
+            border-radius: 50%;
+        }
+        #icctf-blog-wrapper .hero-inner {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        #icctf-blog-wrapper .hero-eyebrow {
+            display: inline-block;
+            background: var(--white);
+            color: var(--primary-green) !important;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 30px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 18px;
+        }
+        #icctf-blog-wrapper .hero-title {
+            font-size: 46px !important;
+            font-weight: 800 !important;
+            color: var(--primary-green) !important;
+            margin-bottom: 14px !important;
+            line-height: 1.15 !important;
+        }
+        #icctf-blog-wrapper .hero-subtitle {
+            font-size: 17px;
+            color: var(--text-light) !important;
+            font-weight: 400;
+            max-width: 620px;
+            margin: 0 auto 36px !important;
+        }
+        #icctf-blog-wrapper .hero-search {
+            background: var(--white);
+            border-radius: 50px;
+            box-shadow: var(--shadow-md);
+            padding: 6px 6px 6px 24px;
+            display: flex;
+            align-items: center;
+            max-width: 600px;
+            margin: 0 auto;
+            gap: 10px;
+        }
+        #icctf-blog-wrapper .hero-search i {
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+        #icctf-blog-wrapper .hero-search input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 14px 6px;
+            font-size: 15px;
+            color: var(--text-dark);
+            background: transparent;
+        }
+        #icctf-blog-wrapper .hero-search button {
+            background: var(--primary-green);
+            color: var(--white);
+            border: none;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s;
+            white-space: nowrap;
+        }
+        #icctf-blog-wrapper .hero-search button:hover {
+            background: var(--dark-green);
+        }
+        #icctf-blog-wrapper .hero-tags {
+            margin-top: 26px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        #icctf-blog-wrapper .hero-tags span {
+            font-weight: 500;
+            color: var(--text-light);
+        }
+        #icctf-blog-wrapper .hero-tags a {
+            color: var(--primary-green) !important;
+            font-weight: 500;
+            padding: 3px 12px;
+            border-radius: 20px;
+            background: var(--white);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            transition: all 0.3s;
+        }
+        #icctf-blog-wrapper .hero-tags a:hover {
+            background: var(--primary-green);
+            color: var(--white) !important;
+        }
+
+        /* ============================================
+           CATEGORY FILTER
+           ============================================ */
+        #icctf-blog-wrapper .filter-section {
+            background: var(--white);
+            padding: 30px 0;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        #icctf-blog-wrapper .filter-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        #icctf-blog-wrapper .filter-tabs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        #icctf-blog-wrapper .filter-tab {
+            padding: 8px 18px;
+            border-radius: 30px;
+            border: 2px solid var(--border);
+            background: var(--white);
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        #icctf-blog-wrapper .filter-tab:hover {
+            border-color: var(--primary-green);
+            color: var(--primary-green);
+        }
+        #icctf-blog-wrapper .filter-tab.active {
+            border-color: var(--primary-green);
+            background: var(--primary-green);
+            color: var(--white);
+            box-shadow: 0 4px 12px rgba(26,122,58,0.25);
+        }
+        #icctf-blog-wrapper .filter-sort {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        #icctf-blog-wrapper .filter-sort select {
+            border: 2px solid var(--border);
+            padding: 6px 30px 6px 12px;
+            border-radius: 20px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+            color: var(--text-dark);
+            cursor: pointer;
+            outline: none;
+            background: var(--white);
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='%237f8c8d' d='M5 6L0 0h10z'/></svg>");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+        }
+
+        /* ============================================
+           FEATURED POST
+           ============================================ */
+        #icctf-blog-wrapper .featured-section {
+            padding: 60px 0 30px;
+            background: var(--white);
+        }
+        #icctf-blog-wrapper .section-eyebrow {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary-green) !important;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        #icctf-blog-wrapper .featured-card {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 0;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            background: var(--white);
+            transition: all 0.4s;
+        }
+        #icctf-blog-wrapper .featured-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        #icctf-blog-wrapper .featured-image {
+            position: relative;
+            min-height: 380px;
+            background-size: cover;
+            background-position: center;
+        }
+        #icctf-blog-wrapper .featured-image::after {
+            content: 'FEATURED';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--accent-orange);
+            color: var(--white);
+            padding: 6px 14px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(243,156,18,0.4);
+        }
+        #icctf-blog-wrapper .featured-content {
+            padding: 40px 36px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        #icctf-blog-wrapper .featured-content .post-tag {
+            margin-bottom: 16px;
+        }
+        #icctf-blog-wrapper .featured-content h2 {
+            font-size: 28px !important;
+            font-weight: 700 !important;
+            line-height: 1.3 !important;
+            margin-bottom: 14px !important;
+            color: var(--text-dark) !important;
+        }
+        #icctf-blog-wrapper .featured-content h2 a {
+            color: var(--text-dark) !important;
+            transition: color 0.3s;
+        }
+        #icctf-blog-wrapper .featured-content h2 a:hover {
+            color: var(--primary-green) !important;
+        }
+        #icctf-blog-wrapper .featured-content p {
+            font-size: 15px;
+            color: var(--text-light) !important;
+            line-height: 1.7 !important;
+            margin-bottom: 22px !important;
+        }
+        #icctf-blog-wrapper .post-meta {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 22px;
+            flex-wrap: wrap;
+        }
+        #icctf-blog-wrapper .post-meta .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        #icctf-blog-wrapper .post-meta i {
+            color: var(--primary-green);
+            font-size: 12px;
+        }
+        #icctf-blog-wrapper .author-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+        #icctf-blog-wrapper .author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        #icctf-blog-wrapper .author-avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--gradient-forest);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 13px;
+        }
+        #icctf-blog-wrapper .author-info .name {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-dark);
+            line-height: 1.2;
+        }
+        #icctf-blog-wrapper .author-info .role {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        #icctf-blog-wrapper .read-more {
+            color: var(--primary-green) !important;
+            font-weight: 600;
+            font-size: 13px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: gap 0.3s;
+        }
+        #icctf-blog-wrapper .read-more:hover {
+            gap: 8px;
+        }
+
+        /* ============================================
+           BLOG GRID
+           ============================================ */
+        #icctf-blog-wrapper .blog-section {
+            padding: 60px 0 80px;
+            background: var(--bg-light);
+        }
+        #icctf-blog-wrapper .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 36px;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        #icctf-blog-wrapper .section-header h2 {
+            font-size: 30px !important;
+            font-weight: 700 !important;
+            color: var(--text-dark) !important;
+        }
+        #icctf-blog-wrapper .section-header h2 .accent-bar {
+            display: inline-block;
+            width: 40px;
+            height: 4px;
+            background: var(--primary-green);
+            border-radius: 2px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+        #icctf-blog-wrapper .section-header .count {
+            font-size: 13px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+        #icctf-blog-wrapper .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        #icctf-blog-wrapper .blog-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.4s;
+            display: flex;
+            flex-direction: column;
+        }
+        #icctf-blog-wrapper .blog-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-6px);
+        }
+        #icctf-blog-wrapper .card-image {
+            position: relative;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+        #icctf-blog-wrapper .card-image::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.35) 100%);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        #icctf-blog-wrapper .blog-card:hover .card-image::before {
+            opacity: 1;
+        }
+        #icctf-blog-wrapper .card-date-chip {
+            position: absolute;
+            bottom: 14px;
+            left: 14px;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(6px);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        #icctf-blog-wrapper .card-date-chip i {
+            color: var(--primary-green);
+            font-size: 11px;
+        }
+        #icctf-blog-wrapper .post-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        #icctf-blog-wrapper .tag-mitigation { background: rgba(26,122,58,0.1); color: var(--primary-green) !important; }
+        #icctf-blog-wrapper .tag-adaptation { background: rgba(243,156,18,0.1); color: var(--accent-orange) !important; }
+        #icctf-blog-wrapper .tag-energy { background: rgba(231,76,60,0.1); color: var(--accent-red) !important; }
+        #icctf-blog-wrapper .tag-marine { background: rgba(41,128,185,0.1); color: var(--accent-blue) !important; }
+        #icctf-blog-wrapper .tag-news { background: rgba(22,160,133,0.1); color: var(--accent-teal) !important; }
+        #icctf-blog-wrapper .tag-insights { background: rgba(142,68,173,0.1); color: #8e44ad !important; }
+        #icctf-blog-wrapper .tag-events { background: rgba(52,73,94,0.1); color: #34495e !important; }
+        #icctf-blog-wrapper .card-body {
+            padding: 22px 22px 18px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        #icctf-blog-wrapper .card-body h3 {
+            font-size: 17px !important;
+            font-weight: 600 !important;
+            line-height: 1.4 !important;
+            margin: 12px 0 10px !important;
+            color: var(--text-dark) !important;
+        }
+        #icctf-blog-wrapper .card-body h3 a {
+            color: var(--text-dark) !important;
+            transition: color 0.3s;
+        }
+        #icctf-blog-wrapper .card-body h3 a:hover {
+            color: var(--primary-green) !important;
+        }
+        #icctf-blog-wrapper .card-body p {
+            font-size: 13px;
+            color: var(--text-light) !important;
+            line-height: 1.65 !important;
+            margin-bottom: 18px !important;
+            flex: 1;
+        }
+        #icctf-blog-wrapper .card-foot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border);
+            padding-top: 14px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        #icctf-blog-wrapper .card-foot .read-time {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        #icctf-blog-wrapper .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            grid-column: 1 / -1;
+            color: var(--text-light);
+        }
+        #icctf-blog-wrapper .no-results i {
+            font-size: 48px;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+        #icctf-blog-wrapper .no-results h3 {
+            font-size: 18px !important;
+            margin-bottom: 6px !important;
+        }
+        #icctf-blog-wrapper .no-results p {
+            color: var(--text-light) !important;
+        }
+
+        /* ============================================
+           PAGINATION
+           ============================================ */
+        #icctf-blog-wrapper .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            margin-top: 50px;
+        }
+        #icctf-blog-wrapper .pagination button {
+            min-width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 2px solid var(--border);
+            background: var(--white);
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.3s;
+            padding: 0 12px;
+        }
+        #icctf-blog-wrapper .pagination button:hover:not(:disabled) {
+            border-color: var(--primary-green);
+            color: var(--primary-green);
+        }
+        #icctf-blog-wrapper .pagination button.active {
+            background: var(--primary-green);
+            border-color: var(--primary-green);
+            color: var(--white);
+        }
+        #icctf-blog-wrapper .pagination button:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        /* ============================================
+           POPULAR + NEWSLETTER (2-col)
+           ============================================ */
+        #icctf-blog-wrapper .insight-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+        #icctf-blog-wrapper .insight-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 50px;
+        }
+        #icctf-blog-wrapper .popular-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        #icctf-blog-wrapper .popular-item {
+            display: flex;
+            gap: 16px;
+            padding: 16px;
+            border-radius: var(--radius);
+            transition: all 0.3s;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+        #icctf-blog-wrapper .popular-item:hover {
+            background: var(--bg-light);
+            border-color: var(--border);
+        }
+        #icctf-blog-wrapper .popular-num {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--primary-green);
+            line-height: 1;
+            min-width: 36px;
+            opacity: 0.85;
+        }
+        #icctf-blog-wrapper .popular-content h4 {
+            font-size: 15px !important;
+            font-weight: 600 !important;
+            line-height: 1.4 !important;
+            margin-bottom: 6px !important;
+            color: var(--text-dark) !important;
+        }
+        #icctf-blog-wrapper .popular-content h4 a {
+            color: var(--text-dark) !important;
+            transition: color 0.3s;
+        }
+        #icctf-blog-wrapper .popular-item:hover h4 a {
+            color: var(--primary-green) !important;
+        }
+        #icctf-blog-wrapper .popular-meta {
+            font-size: 11px;
+            color: var(--text-muted);
+            display: flex;
+            gap: 14px;
+        }
+
+        #icctf-blog-wrapper .newsletter-card {
+            background: var(--gradient-forest);
+            border-radius: var(--radius);
+            padding: 38px 32px;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            height: fit-content;
+            position: sticky;
+            top: 110px;
+        }
+        #icctf-blog-wrapper .newsletter-card::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 180px;
+            height: 180px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50%;
+        }
+        #icctf-blog-wrapper .newsletter-card::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: -50px;
+            width: 140px;
+            height: 140px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+        #icctf-blog-wrapper .newsletter-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: var(--white);
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 2;
+        }
+        #icctf-blog-wrapper .newsletter-card h3 {
+            font-size: 22px !important;
+            font-weight: 700 !important;
+            color: var(--white) !important;
+            margin-bottom: 10px !important;
+            position: relative;
+            z-index: 2;
+        }
+        #icctf-blog-wrapper .newsletter-card p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.9) !important;
+            line-height: 1.6 !important;
+            margin-bottom: 22px !important;
+            position: relative;
+            z-index: 2;
+        }
+        #icctf-blog-wrapper .newsletter-form {
+            position: relative;
+            z-index: 2;
+        }
+        #icctf-blog-wrapper .newsletter-form input {
+            width: 100%;
+            padding: 14px 18px;
+            border: none;
+            border-radius: 30px;
+            font-size: 14px;
+            margin-bottom: 12px;
+            outline: none;
+            color: var(--text-dark);
+        }
+        #icctf-blog-wrapper .newsletter-form button {
+            width: 100%;
+            padding: 14px;
+            border-radius: 30px;
+            border: none;
+            background: var(--white);
+            color: var(--primary-green) !important;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        #icctf-blog-wrapper .newsletter-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        #icctf-blog-wrapper .newsletter-note {
+            font-size: 11px;
+            color: rgba(255,255,255,0.75) !important;
+            text-align: center;
+            margin-top: 14px !important;
+            position: relative;
+            z-index: 2;
+        }
+        #icctf-blog-wrapper .newsletter-success {
+            display: none;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: var(--radius-sm);
+            padding: 14px;
+            text-align: center;
+            margin-top: 12px;
+            font-size: 13px;
+            color: var(--white) !important;
+            position: relative;
+            z-index: 2;
+        }
+        #icctf-blog-wrapper .newsletter-success.show { display: block; }
+
+        /* ============================================
+           CTA
+           ============================================ */
+        #icctf-blog-wrapper .cta-section {
+            background: var(--gradient-forest);
+            padding: 70px 0;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        #icctf-blog-wrapper .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -100px; right: -100px;
+            width: 300px; height: 300px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+        #icctf-blog-wrapper .cta-section::after {
+            content: '';
+            position: absolute;
+            bottom: -80px; left: -80px;
+            width: 250px; height: 250px;
+            background: rgba(255,255,255,0.04);
+            border-radius: 50%;
+        }
+        #icctf-blog-wrapper .cta-section h2 {
+            font-size: 32px !important;
+            font-weight: 700 !important;
+            color: var(--white) !important;
+            margin-bottom: 14px !important;
+            position: relative; z-index: 2;
+        }
+        #icctf-blog-wrapper .cta-section p {
+            font-size: 16px;
+            color: rgba(255,255,255,0.9) !important;
+            max-width: 580px;
+            margin: 0 auto 28px !important;
+            position: relative; z-index: 2;
+        }
+        #icctf-blog-wrapper .cta-btn {
+            display: inline-block;
+            padding: 14px 36px;
+            background: var(--white);
+            color: var(--primary-green) !important;
+            font-weight: 600;
+            font-size: 15px;
+            border-radius: 30px;
+            transition: all 0.3s;
+            box-shadow: var(--shadow-md);
+            border: none;
+            cursor: pointer;
+            position: relative; z-index: 2;
+        }
+        #icctf-blog-wrapper .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* ============================================
+           EMAIL POPUP
+           ============================================ */
+        .email-popup-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+        }
+        .email-popup-overlay.active { display: flex; }
+        .email-popup {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 440px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            position: relative;
+            animation: popupIn 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        @keyframes popupIn {
+            from { transform: scale(0.85); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        .email-popup .popup-close {
+            position: absolute;
+            top: 12px; right: 16px;
+            background: none; border: none;
+            font-size: 22px; color: #7f8c8d;
+            cursor: pointer; padding: 4px 8px;
+        }
+        .email-popup .popup-icon {
+            width: 64px; height: 64px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1a7a3a 0%, #2e9e50 100%);
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px; color: #ffffff;
+        }
+        .email-popup h3 {
+            font-size: 20px; font-weight: 700;
+            color: #2c3e50; margin: 0 0 8px;
+        }
+        .email-popup .popup-desc {
+            font-size: 14px; color: #7f8c8d; margin: 0 0 20px;
+        }
+        .email-popup .popup-email {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: #f0faf3;
+            border: 2px solid #1a7a3a;
+            border-radius: 10px;
+            padding: 12px 22px;
+            font-size: 15px; font-weight: 600;
+            color: #1a7a3a; margin-bottom: 16px;
+            word-break: break-all;
+        }
+        .email-popup .popup-actions {
+            display: flex; gap: 10px; justify-content: center; margin-top: 6px;
+        }
+        .email-popup .popup-actions a,
+        .email-popup .popup-actions button {
+            padding: 10px 22px;
+            border-radius: 8px;
+            font-weight: 600; font-size: 14px;
+            cursor: pointer; transition: all 0.3s;
+            border: none; text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+        }
+        .email-popup .btn-send { background: #1a7a3a; color: #ffffff; }
+        .email-popup .btn-send:hover { background: #0d5a27; }
+        .email-popup .btn-copy { background: #f0f0f0; color: #2c3e50; }
+        .email-popup .btn-copy:hover { background: #e0e0e0; }
+
+        /* ============================================
+           BACK TO TOP
+           ============================================ */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px; right: 30px;
+            width: 44px; height: 44px;
+            background: var(--primary-green);
+            color: var(--white);
+            border: none; border-radius: 50%;
+            font-size: 18px; cursor: pointer;
+            display: none;
+            align-items: center; justify-content: center;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s;
+            z-index: 999;
+        }
+        .back-to-top:hover {
+            background: var(--dark-green);
+            transform: translateY(-3px);
+        }
+        .back-to-top.show { display: flex; }
+
+        /* ============================================
+           SCROLL ANIMATION
+           ============================================ */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.7s ease-out;
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 1024px) {
+            #icctf-blog-wrapper .blog-grid { grid-template-columns: repeat(2, 1fr); }
+            #icctf-blog-wrapper .featured-card { grid-template-columns: 1fr; }
+            #icctf-blog-wrapper .featured-image { min-height: 280px; }
+            #icctf-blog-wrapper .insight-grid { grid-template-columns: 1fr; gap: 40px; }
+            #icctf-blog-wrapper .newsletter-card { position: static; }
+        }
+        @media (max-width: 768px) {
+            #icctf-blog-wrapper .hero-title { font-size: 32px !important; }
+            #icctf-blog-wrapper .hero-subtitle { font-size: 15px; }
+            #icctf-blog-wrapper .hero-search { padding: 4px 4px 4px 16px; }
+            #icctf-blog-wrapper .hero-search button { padding: 10px 18px; font-size: 13px; }
+            #icctf-blog-wrapper .blog-grid { grid-template-columns: 1fr; }
+            #icctf-blog-wrapper .featured-content { padding: 28px 22px; }
+            #icctf-blog-wrapper .featured-content h2 { font-size: 22px !important; }
+            #icctf-blog-wrapper .section-header { flex-direction: column; align-items: flex-start; }
+            #icctf-blog-wrapper .section-header h2 { font-size: 24px !important; }
+            #icctf-blog-wrapper .filter-section { padding: 18px 0; }
+            #icctf-blog-wrapper .blog-hero { padding: 50px 0 40px; }
+        }
+        @media (max-width: 480px) {
+            #icctf-blog-wrapper .hero-title { font-size: 26px !important; }
+            #icctf-blog-wrapper .filter-tab { padding: 6px 14px; font-size: 12px; }
+            #icctf-blog-wrapper .popular-num { font-size: 26px; min-width: 28px; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="icctf-blog-wrapper">
+
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="hero-inner">
+                <span class="hero-eyebrow animate-on-scroll"><i class="fas fa-newspaper" style="margin-right:6px;"></i> ICCTF Insights</span>
+                <h1 class="hero-title animate-on-scroll">Blog &amp; Berita</h1>
+                <p class="hero-subtitle animate-on-scroll">Cerita dari lapangan, kabar program, dan analisis kebijakan iklim Indonesia &mdash; semua di satu tempat.</p>
+                <form class="hero-search animate-on-scroll" onsubmit="return handleHeroSearch(event)">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="heroSearchInput" placeholder="Cari artikel, topik, atau lokasi&hellip;" aria-label="Search articles">
+                    <button type="submit"><i class="fas fa-search" style="margin-right:6px;"></i>Cari</button>
+                </form>
+                <div class="hero-tags animate-on-scroll">
+                    <span>Topik populer:</span>
+                    <a href="#" data-quick="mangrove">Mangrove</a>
+                    <a href="#" data-quick="peatland">Peatland</a>
+                    <a href="#" data-quick="solar">Energi Surya</a>
+                    <a href="#" data-quick="REDD+">REDD+</a>
+                    <a href="#" data-quick="adaptation">Adaptasi</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FILTER BAR (sticky)
+         ============================================ -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-row">
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="filter-tab active" data-cat="all">Semua</button>
+                    <button class="filter-tab" data-cat="mitigation">Land Based</button>
+                    <button class="filter-tab" data-cat="adaptation">Adaptation</button>
+                    <button class="filter-tab" data-cat="energy">Energy</button>
+                    <button class="filter-tab" data-cat="marine">Marine</button>
+                    <button class="filter-tab" data-cat="news">News</button>
+                    <button class="filter-tab" data-cat="insights">Insights</button>
+                    <button class="filter-tab" data-cat="events">Events</button>
+                </div>
+                <div class="filter-sort">
+                    <i class="fas fa-sort"></i>
+                    <span>Urutkan:</span>
+                    <select id="sortSelect">
+                        <option value="newest">Terbaru</option>
+                        <option value="oldest">Terlama</option>
+                        <option value="popular">Paling Dibaca</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FEATURED POST
+         ============================================ -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-eyebrow animate-on-scroll">Editor's Pick</div>
+            <h2 class="animate-on-scroll" style="font-size:30px !important; font-weight:700 !important; margin-bottom:28px !important;">Cerita Utama Pekan Ini</h2>
+            <article class="featured-card animate-on-scroll" id="featuredCard">
+                <!-- populated by JS -->
+            </article>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BLOG GRID
+         ============================================ -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><span class="accent-bar"></span>Artikel Terbaru</h2>
+                <div class="count" id="resultCount">Menampilkan 9 dari 9 artikel</div>
+            </div>
+            <div class="blog-grid" id="blogGrid">
+                <!-- populated by JS -->
+            </div>
+            <div class="pagination" id="pagination">
+                <button id="prevPage" disabled><i class="fas fa-chevron-left"></i></button>
+                <button class="active">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button id="nextPage"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         POPULAR + NEWSLETTER
+         ============================================ -->
+    <section class="insight-section">
+        <div class="container">
+            <div class="insight-grid">
+                <div class="popular-side animate-on-scroll">
+                    <div class="section-eyebrow">Most Read</div>
+                    <h2 style="font-size:28px !important; font-weight:700 !important; margin-bottom:24px !important;">Paling Banyak Dibaca</h2>
+                    <div class="popular-list" id="popularList">
+                        <!-- populated by JS -->
+                    </div>
+                </div>
+                <aside class="newsletter-card animate-on-scroll">
+                    <div class="newsletter-icon"><i class="fas fa-paper-plane"></i></div>
+                    <h3>Berlangganan Newsletter</h3>
+                    <p>Dapatkan rangkuman cerita iklim, update program, dan peluang kolaborasi langsung di inbox kamu &mdash; setiap dua minggu.</p>
+                    <form class="newsletter-form" onsubmit="return handleSubscribe(event)">
+                        <input type="email" placeholder="email@anda.com" required aria-label="Email address">
+                        <button type="submit"><i class="fas fa-envelope"></i> Subscribe</button>
+                    </form>
+                    <p class="newsletter-note">Kami menjaga kerahasiaan email Anda. Berhenti berlangganan kapan saja.</p>
+                    <div class="newsletter-success" id="newsletterSuccess"><i class="fas fa-check-circle" style="margin-right:6px;"></i>Terima kasih! Cek inbox kamu untuk konfirmasi.</div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA
+         ============================================ -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="animate-on-scroll">Punya Cerita Iklim untuk Dibagikan?</h2>
+            <p class="animate-on-scroll">Kami selalu terbuka untuk kontribusi tulisan dari mitra pelaksana, peneliti, dan komunitas. Hubungi tim editorial ICCTF.</p>
+            <button onclick="document.getElementById('emailPopup').classList.add('active')" class="cta-btn animate-on-scroll">Kirim Kontribusi <i class="fas fa-arrow-right" style="margin-left:8px;"></i></button>
+        </div>
+    </section>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+</div><!-- end #icctf-blog-wrapper -->
+
+<!-- Email Popup -->
+<div class="email-popup-overlay" id="emailPopup" onclick="if(event.target===this) this.classList.remove('active')">
+    <div class="email-popup">
+        <button class="popup-close" onclick="document.getElementById('emailPopup').classList.remove('active')" aria-label="Close">&times;</button>
+        <div class="popup-icon"><i class="fas fa-envelope"></i></div>
+        <h3>Hubungi Tim Editorial</h3>
+        <p class="popup-desc">Kirim ide tulisan, press release, atau pertanyaan media ke email kami</p>
+        <div class="popup-email">
+            <i class="fas fa-envelope"></i>
+            secretariat@icctf.or.id
+        </div>
+        <div class="popup-actions">
+            <a href="mailto:secretariat@icctf.or.id?subject=Kontribusi%20Blog%20ICCTF" class="btn-send"><i class="fas fa-paper-plane" style="margin-right:6px;"></i>Kirim Email</a>
+            <button class="btn-copy" onclick="navigator.clipboard.writeText('secretariat@icctf.or.id'); this.innerHTML='<i class=\'fas fa-check\' style=\'margin-right:6px;\'></i>Tersalin!'; setTimeout(()=>{ this.innerHTML='<i class=\'fas fa-copy\' style=\'margin-right:6px;\'></i>Copy'; }, 2000);"><i class="fas fa-copy" style="margin-right:6px;"></i>Copy</button>
+        </div>
+    </div>
+</div>
+
+<script>
+// ============================================
+// BLOG DATA
+// ============================================
+var posts = [
+    {
+        id: 1,
+        title: 'ICCTF dan Bappenas Luncurkan Program Adaptasi Iklim 2026',
+        excerpt: 'Kerja sama strategis ini menyasar 12 provinsi paling rentan dengan total alokasi pendanaan adaptasi terbesar dalam sejarah ICCTF.',
+        category: 'news',
+        categoryLabel: 'News',
+        date: '2026-05-22',
+        readTime: 5,
+        author: 'Tim Editorial',
+        authorRole: 'ICCTF Secretariat',
+        location: 'Jakarta',
+        image: 'https://picsum.photos/seed/icctf-news-1/900/520',
+        featured: true,
+        views: 2840
+    },
+    {
+        id: 2,
+        title: 'Restorasi Mangrove di Pesisir Riau Capai 1.200 Hektar',
+        excerpt: 'Program lima tahun bersama komunitas pesisir berhasil mengembalikan tutupan mangrove yang hilang akibat ekspansi tambak. Apa kunci keberhasilannya?',
+        category: 'marine',
+        categoryLabel: 'Marine Based',
+        date: '2026-05-18',
+        readTime: 7,
+        author: 'Ratna Wijaya',
+        authorRole: 'Field Reporter',
+        location: 'Riau',
+        image: 'https://picsum.photos/seed/icctf-mangrove/900/520',
+        views: 1920
+    },
+    {
+        id: 3,
+        title: 'Peran Pemuda dalam Aksi Iklim: Belajar dari 5 Komunitas',
+        excerpt: 'Dari Aceh sampai Papua, anak muda memimpin inisiatif lokal yang patut jadi inspirasi nasional. Berikut cerita lengkapnya.',
+        category: 'insights',
+        categoryLabel: 'Insights',
+        date: '2026-05-15',
+        readTime: 8,
+        author: 'Dimas Pratama',
+        authorRole: 'Senior Writer',
+        location: 'Nasional',
+        image: 'https://picsum.photos/seed/icctf-youth/900/520',
+        views: 3120
+    },
+    {
+        id: 4,
+        title: '5 Inovasi Energi Terbarukan untuk Desa Terpencil',
+        excerpt: 'Solar mini-grid, mikrohidro, hingga biogas komunal &mdash; teknologi mana yang paling cocok untuk Indonesia Timur?',
+        category: 'energy',
+        categoryLabel: 'Energy',
+        date: '2026-05-10',
+        readTime: 6,
+        author: 'Andi Saputra',
+        authorRole: 'Energy Analyst',
+        location: 'NTT',
+        image: 'https://picsum.photos/seed/icctf-solar/900/520',
+        views: 2410
+    },
+    {
+        id: 5,
+        title: 'Hasil COP30 Belem: Apa Artinya untuk Indonesia?',
+        excerpt: 'Rangkuman hasil negosiasi iklim global dan dampaknya pada NDC, pendanaan iklim, serta sektor kehutanan dan energi nasional.',
+        category: 'news',
+        categoryLabel: 'News',
+        date: '2026-05-05',
+        readTime: 9,
+        author: 'Dr. Sri Mulyani',
+        authorRole: 'Policy Lead',
+        location: 'Belem, Brazil',
+        image: 'https://picsum.photos/seed/icctf-cop30/900/520',
+        views: 4250
+    },
+    {
+        id: 6,
+        title: 'Lestari: Pengelolaan Lahan Gambut di Kalimantan Tengah',
+        excerpt: 'Bagaimana sistem rewetting dan paludikultur menyelamatkan 15.000 hektar gambut sekaligus meningkatkan pendapatan petani lokal.',
+        category: 'mitigation',
+        categoryLabel: 'Land Based',
+        date: '2026-04-28',
+        readTime: 7,
+        author: 'Bayu Kurniawan',
+        authorRole: 'Program Officer',
+        location: 'Kalimantan Tengah',
+        image: 'https://picsum.photos/seed/icctf-peatland/900/520',
+        views: 1680
+    },
+    {
+        id: 7,
+        title: 'Climate-Smart Agriculture: Cerita Petani Sumba',
+        excerpt: 'Varietas tahan kekeringan dan irigasi tetes berbasis surya mengubah produktivitas pertanian di salah satu pulau terkering Indonesia.',
+        category: 'adaptation',
+        categoryLabel: 'Adaptation',
+        date: '2026-04-22',
+        readTime: 6,
+        author: 'Ratna Wijaya',
+        authorRole: 'Field Reporter',
+        location: 'Sumba, NTT',
+        image: 'https://picsum.photos/seed/icctf-farm/900/520',
+        views: 1450
+    },
+    {
+        id: 8,
+        title: 'Investasi Hijau: Skema Pendanaan Iklim Baru ICCTF 2026',
+        excerpt: 'Blended finance, green sukuk, dan results-based payment &mdash; menyibak instrumen baru yang sedang dikembangkan untuk skala nasional.',
+        category: 'insights',
+        categoryLabel: 'Insights',
+        date: '2026-04-18',
+        readTime: 10,
+        author: 'Dr. Tony Wagey',
+        authorRole: 'Executive Director',
+        location: 'Jakarta',
+        image: 'https://picsum.photos/seed/icctf-finance/900/520',
+        views: 3680
+    },
+    {
+        id: 9,
+        title: 'Konservasi Terumbu Karang Bunaken: Update Lapangan 2026',
+        excerpt: 'Setelah lima tahun program rehabilitasi, tutupan karang hidup kembali tumbuh hingga 64%. Berikut kunci keberlanjutannya.',
+        category: 'marine',
+        categoryLabel: 'Marine Based',
+        date: '2026-04-12',
+        readTime: 7,
+        author: 'Made Suarsana',
+        authorRole: 'Marine Specialist',
+        location: 'Sulawesi Utara',
+        image: 'https://picsum.photos/seed/icctf-coral/900/520',
+        views: 2050
+    },
+    {
+        id: 10,
+        title: 'Workshop Climate Finance untuk Pemerintah Daerah',
+        excerpt: 'Lebih dari 60 perwakilan provinsi mengikuti pelatihan akses pendanaan iklim internasional di Yogyakarta.',
+        category: 'events',
+        categoryLabel: 'Events',
+        date: '2026-04-05',
+        readTime: 4,
+        author: 'Tim Editorial',
+        authorRole: 'ICCTF Secretariat',
+        location: 'Yogyakarta',
+        image: 'https://picsum.photos/seed/icctf-workshop/900/520',
+        views: 920
+    },
+    {
+        id: 11,
+        title: 'Peluncuran Atlas Risiko Iklim Indonesia 2026',
+        excerpt: 'Peta interaktif yang memetakan risiko banjir, kekeringan, dan kenaikan muka laut hingga level kabupaten.',
+        category: 'news',
+        categoryLabel: 'News',
+        date: '2026-03-28',
+        readTime: 5,
+        author: 'Tim Editorial',
+        authorRole: 'ICCTF Secretariat',
+        location: 'Jakarta',
+        image: 'https://picsum.photos/seed/icctf-atlas/900/520',
+        views: 1780
+    },
+    {
+        id: 12,
+        title: 'Energi Geotermal Sulawesi Utara: Potensi vs Tantangan',
+        excerpt: 'Mengapa pengembangan panas bumi skala kecil bisa menjadi solusi listrik bersih untuk daerah terpencil di kawasan timur.',
+        category: 'energy',
+        categoryLabel: 'Energy',
+        date: '2026-03-20',
+        readTime: 8,
+        author: 'Andi Saputra',
+        authorRole: 'Energy Analyst',
+        location: 'Sulawesi Utara',
+        image: 'https://picsum.photos/seed/icctf-geothermal/900/520',
+        views: 1340
+    }
+];
+
+// ============================================
+// STATE
+// ============================================
+var state = {
+    category: 'all',
+    sort: 'newest',
+    search: '',
+    page: 1,
+    perPage: 9
+};
+
+// ============================================
+// HELPERS
+// ============================================
+function formatDate(dateStr) {
+    var months = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+    var d = new Date(dateStr);
+    return d.getDate() + ' ' + months[d.getMonth()] + ' ' + d.getFullYear();
+}
+
+function getInitials(name) {
+    return name.split(' ').slice(0,2).map(function(s){ return s[0]; }).join('').toUpperCase();
+}
+
+function getFiltered() {
+    var list = posts.filter(function(p){ return !p.featured || state.category !== 'all' || state.search; });
+    // include all when filtering/searching
+    if (state.category !== 'all' || state.search) {
+        list = posts.slice();
+    }
+    if (state.category !== 'all') {
+        list = list.filter(function(p){ return p.category === state.category; });
+    }
+    if (state.search) {
+        var q = state.search.toLowerCase();
+        list = list.filter(function(p){
+            return p.title.toLowerCase().indexOf(q) > -1
+                || p.excerpt.toLowerCase().indexOf(q) > -1
+                || p.location.toLowerCase().indexOf(q) > -1
+                || p.categoryLabel.toLowerCase().indexOf(q) > -1
+                || p.author.toLowerCase().indexOf(q) > -1;
+        });
+    }
+    if (state.sort === 'newest') {
+        list.sort(function(a,b){ return new Date(b.date) - new Date(a.date); });
+    } else if (state.sort === 'oldest') {
+        list.sort(function(a,b){ return new Date(a.date) - new Date(b.date); });
+    } else if (state.sort === 'popular') {
+        list.sort(function(a,b){ return b.views - a.views; });
+    }
+    return list;
+}
+
+// ============================================
+// RENDER
+// ============================================
+function renderFeatured() {
+    var featured = posts.find(function(p){ return p.featured; }) || posts[0];
+    var tagClass = 'tag-' + featured.category;
+    var html = ''
+        + '<div class="featured-image" style="background-image:url(\'' + featured.image + '\');"></div>'
+        + '<div class="featured-content">'
+        +   '<span class="post-tag ' + tagClass + '">' + featured.categoryLabel + '</span>'
+        +   '<h2><a href="#post-' + featured.id + '">' + featured.title + '</a></h2>'
+        +   '<div class="post-meta">'
+        +     '<span class="meta-item"><i class="fas fa-calendar"></i> ' + formatDate(featured.date) + '</span>'
+        +     '<span class="meta-item"><i class="fas fa-clock"></i> ' + featured.readTime + ' menit baca</span>'
+        +     '<span class="meta-item"><i class="fas fa-map-marker-alt"></i> ' + featured.location + '</span>'
+        +   '</div>'
+        +   '<p>' + featured.excerpt + '</p>'
+        +   '<div class="author-row">'
+        +     '<div class="author">'
+        +       '<div class="author-avatar">' + getInitials(featured.author) + '</div>'
+        +       '<div class="author-info">'
+        +         '<div class="name">' + featured.author + '</div>'
+        +         '<div class="role">' + featured.authorRole + '</div>'
+        +       '</div>'
+        +     '</div>'
+        +     '<a href="#post-' + featured.id + '" class="read-more">Baca selengkapnya <i class="fas fa-arrow-right"></i></a>'
+        +   '</div>'
+        + '</div>';
+    document.getElementById('featuredCard').innerHTML = html;
+}
+
+function renderGrid() {
+    var grid = document.getElementById('blogGrid');
+    var list = getFiltered();
+    // Exclude the featured post from grid only when no filter is active
+    if (state.category === 'all' && !state.search) {
+        list = list.filter(function(p){ return !p.featured; });
+    }
+
+    var totalCount = list.length;
+    var totalPages = Math.max(1, Math.ceil(totalCount / state.perPage));
+    if (state.page > totalPages) state.page = 1;
+    var start = (state.page - 1) * state.perPage;
+    var pageList = list.slice(start, start + state.perPage);
+
+    document.getElementById('resultCount').textContent = 'Menampilkan ' + pageList.length + ' dari ' + totalCount + ' artikel';
+
+    if (pageList.length === 0) {
+        grid.innerHTML = ''
+            + '<div class="no-results">'
+            +   '<i class="fas fa-search"></i>'
+            +   '<h3>Tidak ada artikel ditemukan</h3>'
+            +   '<p>Coba ubah filter kategori atau kata kunci pencarian.</p>'
+            + '</div>';
+    } else {
+        grid.innerHTML = pageList.map(function(p){
+            var tagClass = 'tag-' + p.category;
+            return ''
+                + '<article class="blog-card animate-on-scroll visible" id="post-' + p.id + '">'
+                +   '<div class="card-image" style="background-image:url(\'' + p.image + '\');">'
+                +     '<div class="card-date-chip"><i class="fas fa-calendar-day"></i> ' + formatDate(p.date) + '</div>'
+                +   '</div>'
+                +   '<div class="card-body">'
+                +     '<span class="post-tag ' + tagClass + '">' + p.categoryLabel + '</span>'
+                +     '<h3><a href="#post-' + p.id + '">' + p.title + '</a></h3>'
+                +     '<p>' + p.excerpt + '</p>'
+                +     '<div class="card-foot">'
+                +       '<div class="author">'
+                +         '<div class="author-avatar" style="width:28px; height:28px; font-size:11px;">' + getInitials(p.author) + '</div>'
+                +         '<span style="font-weight:500; color:#2c3e50;">' + p.author + '</span>'
+                +       '</div>'
+                +       '<span class="read-time"><i class="far fa-clock"></i> ' + p.readTime + ' min</span>'
+                +     '</div>'
+                +   '</div>'
+                + '</article>';
+        }).join('');
+    }
+
+    renderPagination(totalPages);
+}
+
+function renderPagination(totalPages) {
+    var pag = document.getElementById('pagination');
+    if (totalPages <= 1) {
+        pag.style.display = 'none';
+        return;
+    }
+    pag.style.display = 'flex';
+    var html = '<button id="prevPage" ' + (state.page === 1 ? 'disabled' : '') + '><i class="fas fa-chevron-left"></i></button>';
+    for (var i = 1; i <= totalPages; i++) {
+        html += '<button class="' + (i === state.page ? 'active' : '') + '" data-page="' + i + '">' + i + '</button>';
+    }
+    html += '<button id="nextPage" ' + (state.page === totalPages ? 'disabled' : '') + '><i class="fas fa-chevron-right"></i></button>';
+    pag.innerHTML = html;
+
+    document.getElementById('prevPage').addEventListener('click', function(){
+        if (state.page > 1) { state.page--; renderGrid(); scrollToGrid(); }
+    });
+    document.getElementById('nextPage').addEventListener('click', function(){
+        if (state.page < totalPages) { state.page++; renderGrid(); scrollToGrid(); }
+    });
+    pag.querySelectorAll('button[data-page]').forEach(function(b){
+        b.addEventListener('click', function(){
+            state.page = parseInt(b.dataset.page);
+            renderGrid();
+            scrollToGrid();
+        });
+    });
+}
+
+function scrollToGrid() {
+    var top = document.getElementById('blogGrid').getBoundingClientRect().top + window.scrollY - 120;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+}
+
+function renderPopular() {
+    var top = posts.slice().sort(function(a,b){ return b.views - a.views; }).slice(0, 5);
+    document.getElementById('popularList').innerHTML = top.map(function(p, i){
+        return ''
+            + '<div class="popular-item">'
+            +   '<div class="popular-num">' + (i+1).toString().padStart(2,'0') + '</div>'
+            +   '<div class="popular-content">'
+            +     '<h4><a href="#post-' + p.id + '">' + p.title + '</a></h4>'
+            +     '<div class="popular-meta">'
+            +       '<span><i class="far fa-eye"></i> ' + p.views.toLocaleString('id-ID') + ' dibaca</span>'
+            +       '<span><i class="far fa-calendar"></i> ' + formatDate(p.date) + '</span>'
+            +     '</div>'
+            +   '</div>'
+            + '</div>';
+    }).join('');
+}
+
+// ============================================
+// EVENT HANDLERS
+// ============================================
+function handleHeroSearch(e) {
+    e.preventDefault();
+    state.search = document.getElementById('heroSearchInput').value.trim();
+    state.page = 1;
+    renderGrid();
+    scrollToGrid();
+    return false;
+}
+
+function handleSubscribe(e) {
+    e.preventDefault();
+    var input = e.target.querySelector('input');
+    document.getElementById('newsletterSuccess').classList.add('show');
+    input.value = '';
+    setTimeout(function(){
+        document.getElementById('newsletterSuccess').classList.remove('show');
+    }, 5000);
+    return false;
+}
+
+// Filter tabs
+document.querySelectorAll('.filter-tab').forEach(function(btn){
+    btn.addEventListener('click', function(){
+        document.querySelectorAll('.filter-tab').forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        state.category = btn.dataset.cat;
+        state.page = 1;
+        renderGrid();
+    });
+});
+
+// Sort
+document.getElementById('sortSelect').addEventListener('change', function(e){
+    state.sort = e.target.value;
+    state.page = 1;
+    renderGrid();
+});
+
+// Quick topic tags
+document.querySelectorAll('.hero-tags a[data-quick]').forEach(function(a){
+    a.addEventListener('click', function(e){
+        e.preventDefault();
+        document.getElementById('heroSearchInput').value = a.dataset.quick;
+        state.search = a.dataset.quick;
+        state.page = 1;
+        renderGrid();
+        scrollToGrid();
+    });
+});
+
+// Live search (debounced)
+var searchTimer;
+document.getElementById('heroSearchInput').addEventListener('input', function(e){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+        state.search = e.target.value.trim();
+        state.page = 1;
+        renderGrid();
+    }, 300);
+});
+
+// Back to top
+var backToTopBtn = document.getElementById('backToTop');
+window.addEventListener('scroll', function() {
+    if (window.scrollY > 400) backToTopBtn.classList.add('show');
+    else backToTopBtn.classList.remove('show');
+});
+backToTopBtn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Scroll animations
+var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.animate-on-scroll').forEach(function(el){ observer.observe(el); });
+
+// ============================================
+// INIT
+// ============================================
+renderFeatured();
+renderGrid();
+renderPopular();
+</script>
+
+</body>
+</html>
